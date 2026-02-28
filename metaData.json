@@ -1,0 +1,7 @@
+{
+  "name": "Sentiment Classifier",
+  "description": "Binary NLP model",
+  "accuracy": "92%",
+  "version": "1.0",
+  "creator": "Anurag"
+}
